@@ -1,0 +1,119 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|c:\\users\\eduardo orozco\\source\\repos\\inventarioti\\inventarioti\\datos\\equipodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\datos\\equipodatos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|c:\\users\\eduardo orozco\\source\\repos\\inventarioti\\inventarioti\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|c:\\users\\eduardo orozco\\source\\repos\\inventarioti\\inventarioti\\modelos\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\modelos\\equipo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|c:\\users\\eduardo orozco\\source\\repos\\inventarioti\\inventarioti\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{665650DD-C87B-4B82-A03D-C14B4788B219}|InventarioTI\\InventarioTI.csproj|C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\inventarioti\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{665650DD-C87B-4B82-A03D-C14B4788B219}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|c:\\users\\eduardo orozco\\source\\repos\\inventarioti\\inventarioti\\datos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F4E6658-BEE8-A16A-11BB-56CDD9DB02EB}|InventarioTI\\InventarioTI.csproj|solutionrelative:inventarioti\\datos\\conexionbd.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.Designer.cs",
+              "RelativeToolTip": "InventarioTI\\Form1.Designer.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAowB4AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T23:42:18.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Equipo.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Modelos\\Equipo.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Modelos\\Equipo.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Modelos\\Equipo.cs",
+              "RelativeToolTip": "InventarioTI\\Modelos\\Equipo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:23:18.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.cs",
+              "RelativeToolTip": "InventarioTI\\Form1.cs",
+              "ViewState": "AgIAAIcAAAAAAAAAAADwv50AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:22:15.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EquipoDatos.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Datos\\EquipoDatos.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Datos\\EquipoDatos.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Datos\\EquipoDatos.cs",
+              "RelativeToolTip": "InventarioTI\\Datos\\EquipoDatos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:21:24.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form1.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Form1.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Form1.cs [Dise\u00F1o]",
+              "RelativeToolTip": "InventarioTI\\Form1.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:04:50.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ConexionBD.cs",
+              "DocumentMoniker": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Datos\\ConexionBD.cs",
+              "RelativeDocumentMoniker": "InventarioTI\\Datos\\ConexionBD.cs",
+              "ToolTip": "C:\\Users\\Eduardo Orozco\\source\\repos\\InventarioTI\\InventarioTI\\Datos\\ConexionBD.cs",
+              "RelativeToolTip": "InventarioTI\\Datos\\ConexionBD.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-21T20:15:50.473Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
